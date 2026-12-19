@@ -1,0 +1,48 @@
+{
+  "$description": "Constellation Phase 0A proposals for visual validation. DTCG 2025.10.",
+  "space": {
+    "$type": "dimension",
+    "related": { "$value": { "value": 0.25, "unit": "rem" } },
+    "item": { "$value": { "value": 0.5, "unit": "rem" } },
+    "group": { "$value": { "value": 0.75, "unit": "rem" } },
+    "section": { "$value": { "value": 1, "unit": "rem" } },
+    "region": { "$value": { "value": 1.5, "unit": "rem" } }
+  },
+  "radius": {
+    "$type": "dimension",
+    "detail": { "$value": { "value": 4, "unit": "px" } },
+    "control": { "$value": { "value": 8, "unit": "px" } },
+    "panel": { "$value": { "value": 14, "unit": "px" } },
+    "feature": { "$value": { "value": 20, "unit": "px" } }
+  },
+  "stroke": {
+    "$type": "dimension",
+    "rule": { "$value": { "value": 1, "unit": "px" } },
+    "focus": { "$value": { "value": 2, "unit": "px" } },
+    "focus-offset": { "$value": { "value": 3, "unit": "px" } }
+  },
+  "size": {
+    "$type": "dimension",
+    "display-min": { "$value": { "value": 2.5, "unit": "rem" } },
+    "display-max": { "$value": { "value": 4, "unit": "rem" } },
+    "title": { "$value": { "value": 2, "unit": "rem" } },
+    "heading-1": { "$value": { "value": 1.5, "unit": "rem" } },
+    "heading-2": { "$value": { "value": 1.25, "unit": "rem" } },
+    "heading-3": { "$value": { "value": 1.125, "unit": "rem" } },
+    "heading-4": { "$value": { "value": 1, "unit": "rem" } },
+    "body": { "$value": { "value": 1, "unit": "rem" } },
+    "label": { "$value": { "value": 1, "unit": "rem" } },
+    "caption": { "$value": { "value": 0.875, "unit": "rem" } }
+  },
+  "weight": {
+    "$type": "fontWeight",
+    "regular": { "$value": 400 },
+    "semibold": { "$value": 600 },
+    "bold": { "$value": 700 }
+  },
+  "leading": {
+    "$type": "number",
+    "reading": { "$value": 1.5 },
+    "heading": { "$value": 1.2 }
+  }
+}
