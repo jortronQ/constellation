@@ -46,3 +46,9 @@ For each context supply every role, even if a component uses only two. Define an
 - Disabled controls use native semantics and cannot activate. Explain why when useful. Read-only values remain readable and selectable where appropriate.
 - Busy actions prevent duplicate submission and announce progress without moving focus. Invalid fields retain input, identify the error and associate recovery text. Announce completion or failure once.
 - Test each combination on its actual background. Do not assume opacity or a single lightening rule works in both appearances. See [acceptance checks](language.md#acceptance-checks).
+
+## Phase 1A application notes
+
+An unknown or incomplete variant supplies **no** overrides, including no scheme override. Inherit the nearest complete ancestor, respecting any intervening explicit default reset. Re-evaluate the originating context for detached content, not the presentation host. The specimens require complete light and dark app maps at startup; without that base they stop rather than combine partial values. They load fixture data once, not a live palette editor.
+
+On web, action and onAction directly colour the primary button. For a native prominent button they describe the purpose of the fill and label: the OS supplies the accent, contrasting foreground, state treatment and focus. A standard secondary button retains system styling. The test palette's action swatch is not a promise of identical native button pixels. Check the key window before judging hierarchy; inactive windows may mute both controls. Do not apply a custom onAction colour over a system-selected fill or infer its contrast from the JSON pairs.

@@ -1,6 +1,6 @@
 # Visual language · Phase 0A foundation
 
-The [audit](audit.md) records observations. The owner and Tech Lead accepted the architecture, vocabulary and validation plan. Sizes and visual defaults are provisional pending rendered validation.
+The [audit](audit.md) records observations. The owner and Tech Lead accepted the architecture, vocabulary and validation plan. The Tech Lead approved all 27 calibrated token values unchanged after [Phase 1B verification](../validation/phase-1b.md). Platform mappings and fixture-specific exceptions still apply.
 
 ## Visual signature
 
@@ -75,3 +75,11 @@ These are selected [WCAG 2.2 A/AA](https://www.w3.org/TR/WCAG22/) checks, not a 
 Prefer the **entire** focused control and indicator unobscured, a 2 px ring offset 3 px or native focus, and 44 × 44 logical touch targets. These are design targets, not universal AA minima. Exercise modal entry, containment, dismissal and focus return. Check polite progress versus urgent alerts for duplicate speech.
 
 Test light, dark, nested overrides, forced colours, increased contrast, reduced motion and reduced transparency where supported. Remove unnecessary motion, replace translucent materials with opaque fills and retain boundaries and meaning without artwork. Test native keyboard navigation, VoiceOver and large accessibility text sizes separately; web measurements alone cannot establish native usability.
+
+## Phase 1 evidence
+
+See the [validation matrix](../validation/README.md) before adopting the illustrative display formula. At a fixed viewport its viewport term did not double with the root. The specimen tests a rem-based alternative without changing the approved endpoints. Native display and title remain the same text style with different placement. Approval covers the token values, not a universal display formula or a requirement to override native styles.
+
+## Phase 1A conclusions
+
+Require proportional enlargement at fixed viewport width, not a particular script or formula. Keep gradient protection specific to the rendered artwork, native control and text metrics platform-owned, and inset exceptions driven by fit (for example, nested samples versus outer panels). These conclusions do not change any concrete value. Heading rank follows document structure on both platforms: a compact section can be level 2 and visually identical lower ranks still need separate levels 5 and 6. See [review evidence](../validation/README.md#phase-1a-remediation).

@@ -1,4 +1,21 @@
-# SwiftUI mapping · source illustration only
+# SwiftUI specimen · Phase 1
+
+From the checkout root on macOS with current Xcode command-line tools, build and run the [standalone source](main.swift):
+
+```sh
+swiftc examples/swiftui/main.swift -o "$TMPDIR/constellation-specimen"
+"$TMPDIR/constellation-specimen"
+```
+
+Close the window to exit. Run the binary from the same directory with `--capture` to replace the light, dark and enlarged sample PNGs. The executable reads the shared JSON relative to the working directory. No package or product checkout is required. Double sample text is a local stress test of the display, title, label, hint and ladder, not OS-wide scaling. See [results](../../validation/README.md).
+
+## Phase 1A checks
+
+Run the compiled binary with `--verify-actions` from the checkout root. This brings the specimen forward, checks app and key-window flags, writes two native-key PNGs and exits. Normal `--capture` views are not evidence of active action styling. Keep native prominent and ordinary buttons; see [role mapping](../../docs/colour.md#phase-1a-application-notes).
+
+Unknown variants inherit both environment values. Each sample presents its own sheet with its resolved map. Explicit resets use the resolved app scheme. Heading levels 1–6 are assigned separately from the text styles. [Repeat checks](../../validation/README.md#repeat-checks) distinguish declarations from VoiceOver behaviour.
+
+## Phase 0A mapping excerpt · illustrative only
 
 The host supplies a complete [role map](../../docs/colour.md) and a resolved app scheme. This excerpt assumes a product-defined `EnvironmentValues.productColours` key with a complete adaptive default and a `ProductColours` type. These are integration points, not library APIs. The host resolves preference separately from the nearest local scheme.
 

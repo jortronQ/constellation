@@ -1,4 +1,12 @@
-# CSS mapping · source illustration only
+# Web specimen · Phase 1
+
+From the checkout root run `node examples/css/serve.mjs` with a free port (default 4387; pass another as the last argument). Visit [the loopback preview](http://127.0.0.1:4387/). Stop your own server with Ctrl+C. No install. [HTML](index.html), [CSS](style.css) and [behaviour](app.js) read the shared JSON through the [preview server](serve.mjs). The specimen scales its fluid display in rem on resize to preserve root enlargement; see [results](../../validation/README.md).
+
+## Phase 1A checks
+
+Unknown inside Plum inherits the full Plum map. The dialogue resolves the opener’s ancestry again on appearance changes. Explicit default bypasses local overrides. Invalid optional maps are skipped as a whole. [Repeat the browser checks](../../validation/README.md#repeat-checks); [private phone access](../../validation/owner.md) is optional and never enabled by default.
+
+## Phase 0A mapping excerpt · illustrative only
 
 The host sets `data-appearance` on the root to the resolved app preference (light or dark), updating it on change. Unmarked descendants inherit. The following [context map](../../docs/colour.md) uses adaptive system colours to show **all** slots without prescribing a product palette. Status text needs an explicit word or symbol. A product variant must bind its own complete map and scheme.
 

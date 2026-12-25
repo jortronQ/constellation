@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-AU">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field notes · Constellation validation</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+<body>
+<main>
+  <header class="banner sky">
+    <svg class="banner__mark sky" aria-hidden="true" viewBox="0 0 64 64">
+      <path fill="white" d="M10 29 54 10 35 54 29 35 46 18 25 31Z"/>
+    </svg>
+    <div><p class="kicker">Constellation · 01</p><h1>Field notes</h1></div>
+  </header>
+  <section class="tools panel" aria-label="Specimen settings">
+    <label>Appearance <select id="mode"><option value="default">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+    <label>Density <select id="density"><option>Roomy</option><option>Compact</option></select></label>
+    <label><input type="checkbox" id="stars" checked> Stars</label>
+    <label><input type="checkbox" id="solid"> Solid</label>
+  </section>
+  <section class="panel journal">
+    <p class="kicker">Observation 07</p>
+    <h2 class="title">Coastal survey</h2>
+    <div class="reading u-tabular"><span>North ridge</span><strong>1,284.60 m</strong><span>08:35</span></div>
+    <form novalidate>
+      <div class="field">
+        <label for="name">Name for this observation in the shared field journal</label>
+        <p id="hint">Enter at least three characters. Nothing leaves this preview.</p>
+        <input id="name" aria-describedby="hint error" required minlength="3" autocomplete="off">
+        <p id="error" aria-live="assertive" aria-atomic="true"></p>
+      </div>
+      <div class="actions">
+        <button class="button button--primary">Save note</button>
+        <button class="button" type="reset">Clear</button>
+        <span role="status" id="result"></span>
+      </div>
+    </form>
+  </section>
+  <section class="panel">
+    <h2 class="h3">Colour contexts</h2>
+    <p>Each preview opens a dialogue outside its original group.</p>
+    <div id="samples"></div>
+  </section>
+  <section class="panel ladder">
+    <h2 class="h1">Type scale</h2>
+    <h3 class="h2">Heading 2 · Transects</h3>
+    <h4 class="h3">Heading 3 · Locations</h4>
+    <h5 class="h4">Heading 4 · North ridge</h5>
+    <h6 class="h4">Same size · Sample A</h6>
+    <p>Body · Morning observations along the coast.</p>
+    <p class="caption">Caption · Synthetic readings only</p>
+  </section>
+</main>
+<dialog aria-labelledby="dialog-title">
+  <h2 id="dialog-title" class="h2" tabindex="-1" autofocus></h2>
+  <p>North ridge · 08:35</p>
+  <form method="dialog"><button class="button">Close</button></form>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+html { background-color: var(--constellation-colour-canvas); color: var(--constellation-colour-text); overflow-wrap: anywhere; }
+body { margin: 0; font: var(--constellation-weight-regular) var(--constellation-size-body)/var(--constellation-leading-reading) system-ui,sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+  background: radial-gradient(ellipse at 0 0,#45b9a845,transparent 65%),radial-gradient(ellipse at 100% 10%,#818be94a,transparent 60%),var(--constellation-colour-canvas); }
+main { width: min(100%, 54rem); margin: auto; padding: var(--constellation-space-region); display: grid; gap: var(--constellation-space-section); }
+main > *, .field, .actions > *, .tools > * { min-width: 0; }
+p,h1,h2,h3,h4,h5,h6 { margin: 0; }
+h1,h2,h3,h4,h5,h6 { line-height: var(--constellation-leading-heading); font-weight: var(--constellation-weight-semibold); }
+h1,.title,.h1 { font-weight: var(--constellation-weight-bold); }
+h1 { letter-spacing: -.04em; }
+.title { font-size: var(--constellation-size-title); letter-spacing: -.025em; }
+.h1 { font-size: var(--constellation-size-heading-1); }
+.h2 { font-size: var(--constellation-size-heading-2); }
+.h3 { font-size: var(--constellation-size-heading-3); }
+.h4 { font-size: var(--constellation-size-heading-4); }
+.caption,#hint,.kicker { font-size: var(--constellation-size-caption); color: var(--constellation-colour-secondary-text); }
+.kicker { text-transform: uppercase; font-weight: var(--constellation-weight-semibold); letter-spacing: .09em; }
+.sky { background-color: #112840; color:white;
+  background-image: radial-gradient(ellipse at 94% 95%,#126461,transparent 60%),radial-gradient(ellipse at 65% 15%,#394889,transparent 65%); }
+.banner { position:relative; isolation:isolate; display:flex; align-items:center; flex-wrap:wrap; gap:var(--constellation-space-section);
+  padding:var(--constellation-space-region); border-radius:var(--constellation-radius-feature); }
+.banner .kicker { color:white; }
+.banner__mark { width:4rem; border-radius:var(--constellation-radius-panel); background-color:#244982; border:1px solid #ffffff55; }
+html[data-stars] .banner::before { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:url(/stars.svg) center/cover; opacity:.55; border-radius:inherit; clip-path:inset(0 0 0 58%); }
+.panel,dialog { background:var(--constellation-colour-surface); color:var(--constellation-colour-text); padding:var(--constellation-space-region); border:var(--constellation-stroke-rule) solid var(--constellation-colour-divider); border-radius:var(--constellation-radius-panel); }
+.tools,.actions,.reading,.sample__row { display:flex; flex-wrap:wrap; align-items:center; gap:var(--constellation-space-group); }
+.tools,.reading,.sample__row { justify-content:space-between; }
+.tools { padding-block:var(--constellation-space-group); }
+label,button { font-size:var(--constellation-size-label); font-weight:var(--constellation-weight-semibold); }
+.tools label { display:flex; align-items:center; flex-wrap:wrap; gap:var(--constellation-space-item); min-height:44px; }
+input,button,select { font:inherit; color:var(--constellation-colour-text); background:var(--constellation-colour-control-surface); border:var(--constellation-stroke-rule) solid var(--constellation-colour-control-edge);
+  padding:var(--constellation-space-item) var(--constellation-space-group); border-radius:var(--constellation-radius-control); min-height:44px; max-width:100%; }
+input[type=checkbox] { margin:0; width:24px; height:24px; min-height:0; accent-color:var(--constellation-colour-action); }
+button { font-weight:var(--constellation-weight-semibold); cursor:pointer; }
+.button--primary { color:var(--constellation-colour-on-action); background:var(--constellation-colour-action); border-color:var(--constellation-colour-action); }
+button:hover,.sample__button { text-decoration:underline; text-underline-offset:.2em; }
+button:active { box-shadow:inset 0 0 0 2px currentColor; }
+:focus-visible { outline:var(--constellation-stroke-focus) solid var(--constellation-colour-focus); outline-offset:var(--constellation-stroke-focus-offset); }
+.journal,.ladder,form,.field,.sample { display:grid; gap:var(--constellation-space-group); grid-template-columns:minmax(0,1fr); }
+.field,.journal { gap:var(--constellation-space-related); }
+.field input { width:100%; margin-block:var(--constellation-space-item); }
+.reading { margin-block:var(--constellation-space-group); padding:var(--constellation-space-item) var(--constellation-space-group); background:var(--constellation-colour-raised); border-radius:var(--constellation-radius-control); }
+.u-tabular { font-variant-numeric:tabular-nums; }
+#result,.success { color:var(--constellation-colour-success); }
+#error,.error { color:var(--constellation-colour-error); }
+.warning { color:var(--constellation-colour-warning); }
+[aria-invalid=true] { border-color:var(--constellation-colour-error); }
+.sample { margin-top:var(--constellation-space-group); padding:var(--constellation-space-section); background:var(--constellation-colour-surface); color:var(--constellation-colour-text); border-radius:var(--constellation-radius-control); border:var(--constellation-stroke-rule) solid var(--constellation-colour-divider); }
+.sample .sample { margin:0; }
+.sample__button { color:var(--constellation-colour-interactive-text); }
+.sample__swatch { display:inline-block; width:1em; height:1em; background:var(--constellation-colour-action); border-radius:var(--constellation-radius-detail); vertical-align:middle; }
+dialog { background:var(--constellation-colour-overlay); max-width:min(28rem,92%); }
+dialog p { margin-block:var(--constellation-space-section); }
+dialog::backdrop { background:#08152399; }
+[data-compact] .panel { padding:var(--constellation-space-group); }
+[data-compact] main,[data-compact] .ladder { gap:var(--constellation-space-item); }
+@media (max-width: 38rem) {
+  main,.panel,.banner { padding:var(--constellation-space-section); }
+  .sample { padding:var(--constellation-space-item); }
+  .banner__mark { width:3rem; }
+  body::before { display:none; }
+}
+[data-solid] body::before,[data-solid][data-stars] .banner::before { display:none; }
+[data-solid] .sky { background-image:none; }
+@media (forced-colors:active),(prefers-contrast:more),(prefers-reduced-transparency:reduce) {
+  body::before,html[data-stars] .banner::before { display:none; }
+  .sky { background-image:none; }
+}
+@media (forced-colors:active) { .banner__mark { color:CanvasText; } .banner__mark path { fill:currentColor; } }
+
+/* Preserve user scaling: the fluid term is converted to rem at the reference root. */
+h1 { font-size: clamp(var(--constellation-size-display-min), var(--fluid-display, 2.5rem), var(--constellation-size-display-max)); }
+.sample__row > * { min-width: 0; overflow-wrap: anywhere; }
+.sample__row button { max-width: 100%; }
+:focus-visible { scroll-margin: 8px; }
+@media (max-width: 24rem) {
+  .sample { padding: min(var(--constellation-space-item), 2vw); }
+  .tools label { max-width: 100%; }
+}
+/* Protect the small eyebrow when text wraps across the lightest stars. */
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background: rgb(5 17 32 / 40%);
+}
+@media (forced-colors: active), (prefers-reduced-transparency: reduce) {
+  .banner::after { display: none; }
+}

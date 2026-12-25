@@ -1,6 +1,6 @@
 # Token and naming contract
 
-**Owner-endorsed direction, Phase 0A:** use the [DTCG 2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) for [concrete values](../tokens/foundations.json). Group `$type` applies to each child token's `$value`. Values are proposals. The format does not require us to ship a resolver, generator or package.
+**Owner-endorsed direction, Phase 0A:** use the [DTCG 2025.10 Format Module](https://www.designtokens.org/tr/2025.10/format/) for [concrete values](../tokens/foundations.json). Group `$type` applies to each child token's `$value`. All 27 concrete values were approved unchanged after [Phase 1B verification](../validation/phase-1b.md). The format does not require us to ship a resolver, generator or package.
 
 | Path | Web mapping | Apple mapping |
 | --- | --- | --- |
@@ -18,3 +18,7 @@ The [colour contract](colour.md), elevation order, font stacks, responsive formu
 ## Web components
 
 Prefer BEM for new components: `block`, `block__element`, `block--modifier`, `block__element--modifier`. Keep the base class alongside its modifier, e.g. `preferences__hint preferences__hint--compact`. Avoid encoding DOM depth or colour names. Keep layout (`l-stack`) and single-purpose utilities (`u-tabular`) separate. Use `data-colour-context` on a scope, not a theme modifier on every component. Use native controls, pseudo-classes and meaningful attributes such as `:checked`, `:disabled`, `:focus-visible`, `[aria-pressed="true"]` and `[aria-invalid="true"]`, not parallel state classes. No wholesale renaming of existing selectors.
+
+## Phase 1 mapping check
+
+The [web specimen](../examples/css/app.js) reads all concrete leaves at runtime. Its display interpolation converts the viewport contribution into reference rem on resize to preserve text enlargement. The [macOS specimen](../examples/swiftui/main.swift) reads geometry directly, retaining native control metrics, semantic fonts, weights, leading and focus. Its optional double-size comparison uses preferred native point sizes, not CSS sizes. Neither platform needs generated constants. The [source check](../validation/check.mjs) compares paths and example values; see [rendered findings](../validation/README.md) for the limits of parity. No token values changed.
