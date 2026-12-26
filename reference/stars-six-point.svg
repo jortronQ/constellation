@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" aria-hidden="true">
+  <!-- Website identity trial: six tapered diffraction spikes at fixed coordinates. -->
+  <defs>
+    <path id="star" d="M0-1 .13-.225 .866-.5 .26 0 .866.5 .13.225 0 1 -.13.225 -.866.5 -.26 0 -.866-.5 -.13-.225 Z"/>
+  </defs>
+  <g fill="white">
+    <g opacity=".28">
+      <use href="#star" transform="translate(13 81) scale(.9)"/>
+      <use href="#star" transform="translate(54 24) scale(.9)"/>
+      <use href="#star" transform="translate(95 137) scale(.9)"/>
+      <use href="#star" transform="translate(138 40) scale(.9)"/>
+      <use href="#star" transform="translate(181 153) scale(.9)"/>
+      <use href="#star" transform="translate(230 102) scale(.9)"/>
+      <use href="#star" transform="translate(258 17) scale(.9)"/>
+      <use href="#star" transform="translate(304 111) scale(.9)"/>
+    </g>
+    <g opacity=".46">
+      <use href="#star" transform="translate(29 148) scale(1.4)"/>
+      <use href="#star" transform="translate(68 57) scale(1.4)"/>
+      <use href="#star" transform="translate(113 15) scale(1.4)"/>
+      <use href="#star" transform="translate(152 119) scale(1.4)"/>
+      <use href="#star" transform="translate(212 54) scale(1.4)"/>
+      <use href="#star" transform="translate(270 164) scale(1.4)"/>
+      <use href="#star" transform="translate(289 65) scale(1.4)"/>
+    </g>
+    <g opacity=".65">
+      <use href="#star" transform="translate(46 102) scale(2)"/>
+      <use href="#star" transform="translate(192 28) scale(2)"/>
+      <use href="#star" transform="translate(253 126) scale(2)"/>
+    </g>
+  </g>
+</svg>

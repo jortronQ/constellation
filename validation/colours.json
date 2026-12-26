@@ -1,0 +1,26 @@
+{
+  "light": {
+    "scheme": "light",
+    "canvas": "#eef3ef", "surface": "#ffffff", "raised": "#edf5f2", "overlay": "#ffffff",
+    "controlSurface": "#ffffff", "text": "#142e33", "secondaryText": "#415d61",
+    "divider": "#c5d6d4", "controlEdge": "#637d7d", "interactiveText": "#006054",
+    "action": "#006054", "onAction": "#ffffff", "focus": "#963909",
+    "success": "#166044", "warning": "#804709", "error": "#a32d38"
+  },
+  "dark": {
+    "scheme": "dark",
+    "canvas": "#0b1826", "surface": "#112638", "raised": "#1a3445", "overlay": "#152e3e",
+    "controlSurface": "#0d1e2e", "text": "#f4faf9", "secondaryText": "#bed2d9",
+    "divider": "#35505f", "controlEdge": "#95aeb8", "interactiveText": "#8be8d3",
+    "action": "#8be8d3", "onAction": "#102b2a", "focus": "#ffcd89",
+    "success": "#99e7b4", "warning": "#ffd394", "error": "#ffafb9"
+  },
+  "plum": {
+    "scheme": "dark",
+    "canvas": "#291c34", "surface": "#352445", "raised": "#483456", "overlay": "#412e4e",
+    "controlSurface": "#281933", "text": "#fff8ff", "secondaryText": "#e3cdeb",
+    "divider": "#735580", "controlEdge": "#c9a3d8", "interactiveText": "#ffd49e",
+    "action": "#ffd49e", "onAction": "#341c2d", "focus": "#99ebf7",
+    "success": "#a5efc9", "warning": "#ffe79c", "error": "#ffbdc5"
+  }
+}

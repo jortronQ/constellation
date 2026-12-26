@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Constellation’s shared design foundations for independent products.">
+  <title>{{title}}</title>
+  <link rel="icon" href="{{root}}reference/brand-mark-small.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="{{root}}reference/brand-mark-small-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="{{root}}reference/foundations.css">
+  <link rel="stylesheet" href="{{root}}reference/style.css">
+  <script type="module" src="{{root}}reference/display.js"></script>
+  {{script}}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="masthead__name" href="{{root}}">
+        <picture class="masthead__mark">
+          <source media="(prefers-color-scheme: dark)" srcset="{{root}}reference/brand-mark-small-dark.svg">
+          <img src="{{root}}reference/brand-mark-small.svg" width="400" height="400" alt="">
+        </picture>
+        <picture class="brand-wordmark masthead__wordmark">
+          <source media="(prefers-color-scheme: dark)" srcset="{{root}}reference/wordmark-paired-dark.svg">
+          <img src="{{root}}reference/wordmark-paired.svg" width="1713" height="292" alt="Constellation">
+        </picture>
+        <span class="brand-name">Constellation</span>
+      </a>
+      <nav aria-label="Site">
+        <ul class="l-inline">
+          <li><a href="{{root}}#playground">Playground</a></li>
+          <li><a href="{{root}}#foundations">Tokens</a></li>
+          <li><a href="{{root}}docs/"{{guidanceCurrent}}>Guidance</a></li>
+          <li><a href="{{root}}validation/README.html"{{evidenceCurrent}}>Evidence</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+{{content}}
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p>Constellation · Shared design foundations</p>
+      <a href="{{root}}docs/roadmap.html">Decisions and roadmap</a>
+    </div>
+  </footer>
+</body>
+</html>
