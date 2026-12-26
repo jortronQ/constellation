@@ -1,6 +1,6 @@
 # GitHub Pages publication plan · Phase 2
 
-**Tech Lead review and final owner verification complete; integration approval pending. No commit, push, workflow or publication authorised by this plan.** This publishes the reference website only, not a versioned distribution, a consumer migration or Phase 3.
+**Phase 2 published and final owner verification complete · 26 December 2026.** The original publication plan below is retained alongside deployment records. Future deployments require separate authorisation. This publishes the reference website only, not a versioned distribution, a consumer migration or Phase 3.
 
 ## Publish the static export, not the repository
 
@@ -41,3 +41,10 @@ Stage by path: one buildable content commit for the reference, production artwor
 - **Browser checks:** Chrome 159 and WebKit 26 passed light/dark switching, narrow layout, keyboard interaction and no-script guidance. Chrome clipboard checks passed over HTTPS. Both favicon assets resolved in the corresponding appearance after a cache-bypassing reload; tab artwork and physical-device accessibility are covered by the earlier owner verification, not a new production device test.
 
 No versioned release or Phase 3 work was undertaken.
+
+## Favicon compatibility redeployment · 26 December 2026
+
+- **Review:** [PR #3](https://github.com/jortronQ/constellation/pull/3) contained only the icon compatibility fix, its validation and the publication and owner records. The owner approved the fix and confirmed that LAN testing passed.
+- **Provenance:** [reviewed main commit](https://github.com/jortronQ/constellation/commit/6d720900e4343e6042538b14a537d9f1420b5e55be13018fb78b0a0d20318cfe) · [successful manual run 51910837215](https://github.com/jortronQ/constellation/actions/runs/51910837215) · artifact `17897318801` · deployment `8857524275`. Pages settings and the main-only deployment policy were unchanged.
+- **Live checks:** All 78 publicly served files matched the reviewed 79-file export byte for byte. HTTPS, MIME types, a deep guidance link and 404 responses for private paths passed. Chrome and WebKit decoded all four icon variants under the project prefix and passed the targeted appearance, keyboard, layout and no-script checks. The owner’s LAN pass is recorded separately from public verification.
+- **Final owner result:** The owner confirmed on 26 December 2026 that the deployed favicon looks good on both Chrome and Safari on their iPhone. The compatibility defect is closed. No per-browser build or independent physical-device observation is claimed.

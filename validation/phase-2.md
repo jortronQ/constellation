@@ -131,4 +131,4 @@ The candidate removes media selection from browser chrome and offers one fixed, 
 
 Fresh desktop Chrome profiles stored the new ICO as the tab favicon on a nested page in both appearances. Chrome and WebKit loaded and decoded every icon format beneath the project prefix, retained adaptive on-page branding and passed the targeted browser regressions. The owner subsequently confirmed that LAN testing passed and approved the fix. No per-browser LAN transcript was supplied. This confirms the preview, not a fresh iPhone tab-switcher result against the public deployment.
 
-Live deployment evidence is recorded separately in the repository publication plan. These checks do not establish full WCAG conformance.
+**Final owner result · 26 December 2026:** The owner confirmed that the published favicon looks good in both iPhone Chrome and Safari following the manual compatibility redeployment. The defect is closed. No individual browser build or independent physical-device observation was supplied. Live deployment evidence is recorded separately in the repository publication plan. Phase 2 verification is complete; these checks do not establish full WCAG conformance.
