@@ -123,4 +123,12 @@ Chrome, 1440 × 1000 CSS px desktop and 320 × 844 CSS px emulated mobile. Earli
 - The preview was tested on loopback and the selected LAN interface. Default mode accepted loopback only; opt-in mode served identical responses on both addresses, including MIME types, redirects and exclusion of an owner master. Invalid addresses and arguments were rejected. An unavailable LAN address released the loopback listener, and an occupied port did not disturb the existing preview.
 - Chrome 159.0.8154.113 and WebKit 26.0 repeated the appearance, layout, keyboard, accessible-name and no-script checks. Chrome clipboard and contrast results were unchanged. The physical-device and spoken results above remain owner-reported evidence.
 
-No publication, deployed Pages verification, full WCAG conformance or Phase 3 work is claimed.
+### iPhone favicon follow-up
+
+The owner observed a light-violet tab icon in Safari while the page was in light appearance, and a generic globe in iPhone Chrome. GitHub showed its own favicon in the same Chrome tab switcher. The published Constellation page declared only two media-dependent SVG icons; both returned HTTP 200 with the correct MIME type. GitHub declared unconditional SVG and PNG candidates. Media selection and the lack of a raster fallback are plausible contributors, not an isolated cause.
+
+The candidate removes media selection from browser chrome and offers one fixed, high-contrast composition in SVG, PNG, ICO and Apple touch formats. Both existing adaptive small-mark SVGs and the adaptive masthead and introduction are unchanged. The install-free export validated 760 local references across 79 files, including unconditional declarations on every page, PNG dimensions and ICO frames.
+
+Fresh desktop Chrome profiles stored the new ICO as the tab favicon on a nested page in both appearances. Chrome and WebKit loaded and decoded every icon format beneath the project prefix, retained adaptive on-page branding and passed the targeted browser regressions. The owner subsequently confirmed that LAN testing passed and approved the fix. No per-browser LAN transcript was supplied. This confirms the preview, not a fresh iPhone tab-switcher result against the public deployment.
+
+Live deployment evidence is recorded separately in the repository publication plan. These checks do not establish full WCAG conformance.
