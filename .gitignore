@@ -148,6 +148,16 @@ vite.config.ts.timestamp-*
 # Astro generated types
 .astro/
 
+# Affinity editing locks (not authoring sources)
+*.af~lock~
+
+# Local Constellation artwork masters and design trials
+/generated_images/
+/reference/mark.svg
+/reference/mark-e4*.svg
+/reference/wordmark-v4*.svg
+/reference/*.af
+
 # Turbo Repo (https://turborepo.dev/)
 .turbo
 

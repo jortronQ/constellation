@@ -28,10 +28,21 @@ The Tech Lead accepted F09–F12 and the independent review. [Owner evidence](..
 
 [Evidence and dispositions](../validation/phase-1b.md): F13 retain verified heading semantics and clarify navigation; F14 distinguish failed saves without moving focus; F15 focus the web title and name the native sheet. The [owner VoiceOver retests](../validation/owner-verification-results--1B.md) closed F13–F15 and WEB-01. The SwiftUI rotor exposed only the scroll area; sequential headings worked after interaction. This is a platform observation, not a confirmed defect.
 
-**Final foundation approval · 25 December 2026.** The Tech Lead approved the architecture and all 27 calibrated token values unchanged. This targeted evidence does not establish full WCAG conformance. Phase 2 has not started and requires separate authorisation; approval does not authorise publication, a release or consumer migration.
+**Final foundation approval · 25 December 2026.** The Tech Lead approved the architecture and all 27 calibrated token values unchanged. This targeted evidence does not establish full WCAG conformance. Foundation approval did not by itself authorise Phase 2 or any publication, release or consumer migration.
+
+## Phase 2 · interactive reference, integration approval pending
+
+Authorised from `fa53708`: build and verify a static GitHub Pages reference locally. The reference reads the same token source, shows copyable CSS and a semantic SwiftUI mapping, and labels native captures as static evidence. It offers appearance, density, artwork and narrow-layout controls while keeping guidance readable without JavaScript. [Local verification](../validation/phase-2.md) uses the Phase 1B accessibility baseline and tests under a repository-style URL prefix.
+
+The Tech Lead review refinement adds a [website-specific identity](website.md) and a shared shell for static pages rendered from canonical Markdown. The foundation contract is unchanged.
+
+Phase 2A [owner verification](../validation/owner-verification-results--2A.md) passed. Two minor iPhone findings were addressed and [retested locally](../validation/phase-2.md#phase-2a-targeted-retest). The macOS VoiceOver rotor observation is recorded separately from implementation defects.
+
+The owner visually accepted the final branding: the owner-edited E4 mark in standard and small optical sizes, standalone and paired wordmarks, and six-pointed artwork on the site and in the playground. See the [identity rules](website.md) and [final verification](../validation/phase-2.md#phase-2-final-review) for local results and the successful final focused owner verification on 26 December 2026. The shared foundation values, product boundaries and Phase 1 examples remain unchanged.
+
+**Review gate:** the Tech Lead review and final owner checks are complete. Approval is still required before committing or pushing the Phase 2 integration branch. Publication and Phase 3 require separate authorisation; no hosting configuration has been changed.
 
 ## Later phases · separately authorised
 
-2. **Interactive GitHub Pages reference.** Start with static HTML, CSS and a small script using project-relative URLs. Read the same tokens, show values and copyable mappings, and label native captures accurately. Offer appearance, density, artwork and narrow-layout controls. Keep guidance readable without JavaScript. Verify paths, accessibility and mobile reflow before publication approval.
 3. **Versioned distribution.** Confirm redistribution rights and exclude product marks. Pilot a pinned pre-1.0 archive of tokens, neutral assets, examples, guidance and changelog. Verify offline adoption and rollback. From 1.0, classify incompatible visual, unit or role changes as major, compatible additions as minor and compatible corrections as patch. Document replacements and obtain release approval.
 4. **Automation only where justified.** If mappings drift, prioritise parity checks. Consider generation, a resolver or platform packages only with a demonstrated consumer need. Retain a single concrete token source.

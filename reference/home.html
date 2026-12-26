@@ -1,0 +1,164 @@
+  <main id="main" tabindex="-1" class="reference">
+    <header class="intro">
+      <div class="intro__content">
+        <p class="intro__label">Design reference</p>
+        <h1 class="display">
+          <picture class="brand-wordmark intro__wordmark">
+            <source media="(prefers-color-scheme: dark)" srcset="./reference/wordmark-paired-dark.svg">
+            <img src="./reference/wordmark-paired.svg" width="1713" height="292" alt="Constellation">
+          </picture>
+          <span class="brand-name">Constellation</span>
+        </h1>
+        <p class="intro__summary">One design language for independent products. Explore the shared foundations, then map them to the controls and conventions your product already uses.</p>
+        <div class="l-inline">
+          <a class="link-button link-button--primary" href="#playground">Explore the playground</a>
+          <a class="link-button" href="./docs/language.html">Read the visual language</a>
+        </div>
+      </div>
+      <picture class="intro__mark">
+        <source media="(prefers-color-scheme: dark)" srcset="./reference/brand-mark-dark.svg">
+        <img src="./reference/brand-mark.svg" width="400" height="400" alt="">
+      </picture>
+    </header>
+
+    <section id="playground" aria-labelledby="playground-title">
+      <div class="section-heading">
+        <h2 id="playground-title">Playground</h2>
+        <p>Change the preview without changing the reference around it.</p>
+      </div>
+      <p id="preview-status" role="status">The interactive preview needs JavaScript and the local JSON files. The guidance below remains available.</p>
+      <div class="playground" id="workbench" hidden>
+        <fieldset class="settings">
+          <legend>Preview settings</legend>
+          <label for="appearance">Appearance</label>
+          <select id="appearance">
+            <option value="default">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+          <label for="density">Density</label>
+          <select id="density"><option value="roomy">Roomy</option><option value="compact">Compact</option></select>
+          <label for="artwork">Artwork</label>
+          <select id="artwork">
+            <option value="stars">Mesh and stars</option>
+            <option value="mesh">Mesh only</option>
+            <option value="solid">Solid</option>
+          </select>
+          <label class="settings__check"><input type="checkbox" id="narrow"> Narrow layout</label>
+          <p>Narrow limits the specimen, not the browser viewport. System accessibility preferences can suppress artwork.</p>
+        </fieldset>
+        <div class="playground__stage">
+          <section class="specimen" id="specimen" data-colour-context="default" aria-labelledby="specimen-title">
+            <header class="specimen__sky">
+              <h3 id="specimen-title">Field notes</h3>
+              <p>Coastal survey · synthetic example</p>
+            </header>
+            <div class="specimen__body">
+              <div class="reading l-inline">
+                <span>North ridge</span><strong>1,284.60 m</strong><span>08:35</span>
+              </div>
+              <form id="note" novalidate>
+                <label for="observation">Name for this observation in the shared field journal</label>
+                <p id="note-hint">Enter at least three characters. Nothing is stored.</p>
+                <input id="observation" required minlength="3" aria-describedby="note-hint note-error" autocomplete="off">
+                <p class="feedback feedback--error" id="note-error" aria-live="assertive" aria-atomic="true"></p>
+                <div class="l-inline">
+                  <button class="button--primary">Save note</button>
+                  <button type="reset">Clear</button>
+                </div>
+                <p class="feedback feedback--success" id="note-result" role="status"></p>
+              </form>
+              <details class="contexts">
+                <summary>Inspect colour contexts</summary>
+                <div class="context" data-colour-context="dark">
+                  <p><strong>Dark override</strong></p>
+                  <div class="context" data-colour-context="light">
+                    <p><strong>Light override</strong></p>
+                    <div class="context" data-colour-context="default">
+                      <p><strong>Reset to app appearance</strong></p>
+                      <button id="open-preview" type="button">Open reset preview</button>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="foundations" aria-labelledby="foundations-title">
+      <div class="section-heading">
+        <h2 id="foundations-title">Foundation tokens</h2>
+        <p>The <a href="./tokens/foundations.json">approved DTCG source</a> defines spacing, radii, strokes, type sizes, weights and leading. It does not define a palette.</p>
+      </div>
+      <div class="mappings">
+        <section class="panel" aria-labelledby="web-mapping-title">
+          <h3 id="web-mapping-title">CSS custom properties</h3>
+          <p>Keep the units as written. Use the custom properties in your own styles.</p>
+          <p id="token-status" role="status"></p>
+          <div id="token-output" hidden>
+            <div class="l-inline">
+              <label for="token-group">Token group</label>
+              <select id="token-group"></select>
+              <button id="copy-css" type="button" hidden>Copy CSS</button>
+            </div>
+            <pre><code id="css-values"></code></pre>
+            <p class="feedback" id="copy-result" role="status"></p>
+          </div>
+          <p><a href="./docs/tokens.html">Read the token and naming contract</a></p>
+        </section>
+        <section class="panel" aria-labelledby="native-mapping-title">
+          <h3 id="native-mapping-title">SwiftUI mapping</h3>
+          <p>Map geometry to logical points and keep semantic text styles, native control metrics and native focus.</p>
+          <div class="l-inline" id="native-copy" hidden>
+            <button id="copy-swift" type="button">Copy SwiftUI</button>
+            <p id="swift-copy-result" role="status"></p>
+          </div>
+          <pre><code id="swift-values">VStack(alignment: .leading, spacing: 12) {
+    Text("Preview").font(.headline)
+    Toggle("Use solid colour", isOn: $solid)
+}
+.padding(16)</code></pre>
+          <p><code>space.group</code> → 12 pt and <code>space.section</code> → 16 pt at the reference size. <code>size.heading-3</code> maps to <code>.headline</code>, not a fixed point size.</p>
+        </section>
+      </div>
+    </section>
+
+    <section id="native" aria-labelledby="native-title">
+      <div class="section-heading">
+        <h2 id="native-title">Native captures</h2>
+        <p>Static macOS SwiftUI captures from Phase 1, not live controls or a promise of web-to-native pixel parity.</p>
+      </div>
+      <div class="mappings">
+        <figure class="panel capture">
+          <a href="./validation/captures/native-light.png"><img src="./validation/captures/native-light.png" alt="Open full-size macOS light appearance capture" loading="lazy"></a>
+          <figcaption>Light appearance · Field notes with system controls and the colour-context examples.</figcaption>
+        </figure>
+        <figure class="panel capture">
+          <a href="./validation/captures/native-dark.png"><img src="./validation/captures/native-dark.png" alt="Open full-size macOS dark appearance capture" loading="lazy"></a>
+          <figcaption>Dark appearance · The SwiftUI specimen in a narrow, compact window.</figcaption>
+        </figure>
+      </div>
+      <p><a href="./validation/README.html">Phase 1 validation and reproduction</a> · <a href="./validation/phase-1b.html">Phase 1B accessibility baseline</a></p>
+    </section>
+
+    <section id="ownership" aria-labelledby="ownership-title">
+      <div class="section-heading">
+        <h2 id="ownership-title">What products own</h2>
+        <p>Constellation shares relationships, roles and patterns. Products keep their palettes, names, marks, artwork masters and domain language. The playground uses synthetic data and demonstration colours, not a shared brand palette.</p>
+      </div>
+      <ul class="l-inline">
+        <li><a href="./docs/identity.html">Product identity boundaries</a></li>
+        <li><a href="./docs/language.html">Visual language</a></li>
+        <li><a href="./docs/colour.html">Colour contexts</a></li>
+        <li><a href="./docs/roadmap.html">Roadmap</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <dialog id="preview" aria-labelledby="preview-title">
+    <h2 id="preview-title" tabindex="-1" autofocus>Reset preview</h2>
+    <p>This dialogue uses the originating context, which resets to the app appearance.</p>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
