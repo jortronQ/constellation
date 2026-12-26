@@ -149,6 +149,7 @@ export async function buildReference() {
   const assets = new Set([
     'reference/app.js', 'reference/display.js', 'reference/contracts.mjs', 'reference/style.css', 'reference/colours.json',
     ...brandArtwork.map(name => `reference/${name}.svg`),
+    'reference/favicon.svg', 'reference/favicon-32.png', 'reference/favicon.ico', 'reference/apple-touch-icon.png',
     'reference/stars-six-point.svg', 'assets/stars.svg',
     'tokens/foundations.json', 'validation/colours.json',
     'validation/captures/native-light.png', 'validation/captures/native-dark.png'

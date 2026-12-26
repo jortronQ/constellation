@@ -32,3 +32,12 @@ Keep original owner files and trial artwork intact in the checkout or in an owne
 The dedicated integration branch `phase-2/reference` starts at `fa53708`. The remote `main` ref was verified at `9e91224`, so the PR will also include the two existing foundation commits. Before any remote write, recheck the upstream and authenticated account. Do not direct-push `main` or rewrite foundation history.
 
 Stage by path: one buildable content commit for the reference, production artwork, documentation, checks and intended evidence; a second, separately reviewed commit or PR for the manual Pages workflow. Open a PR to `main` with the review evidence, scope exclusions and any owner follow-up. Prefer a non-rewriting integration that preserves the approved foundation history and commit boundaries, subject to branch protection. Do not combine PR integration with publication authorisation.
+
+## First publication record · 26 December 2026
+
+- **Live site:** [Constellation](https://jortronq.github.io/constellation/), HTTPS enforced, no custom domain. Before publication, Pages was disabled and no deployment environment existed. The Pages source is now GitHub Actions; the sole `github-pages` deployment policy is the `main` branch. The workflow remains manual-only.
+- **Provenance:** [approved main commit](https://github.com/jortronQ/constellation/commit/643e8fad5df862731dff3102cd220fb8f1b534a01893d9166400805d2018493a) · [successful manual run 51907703646](https://github.com/jortronQ/constellation/actions/runs/51907703646) · artifact `17896620360` · deployment `8857153880`. The workflow summary records the full 75-file manifest, including `.nojekyll`.
+- **Live checks:** All 74 public content files matched the approved static export byte for byte. Checked HTTPS, MIME types, direct guidance and evidence routes, deep links and sample source downloads. Owner masters, generated drafts and the build-time vendor bundle returned HTTP 404.
+- **Browser checks:** Chrome 159 and WebKit 26 passed light/dark switching, narrow layout, keyboard interaction and no-script guidance. Chrome clipboard checks passed over HTTPS. Both favicon assets resolved in the corresponding appearance after a cache-bypassing reload; tab artwork and physical-device accessibility are covered by the earlier owner verification, not a new production device test.
+
+No versioned release or Phase 3 work was undertaken.
