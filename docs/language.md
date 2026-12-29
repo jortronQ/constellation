@@ -14,7 +14,7 @@ The [audit](audit.md) records observations. The owner and Tech Lead accepted the
 
 For new meshes use three product inputs: a broad **base**, a soft off-centre **transition** and a smaller **highlight** near an edge. Overlap radial washes or interpolate a grid with derived shades. Do not reduce this to three linear stripes or force existing artwork into three literal samples. Prefer one prominent mesh per composition.
 
-Optional stars sit above the mesh but below the mark or content. Use a fixed seed or [fixed coordinates](../assets/stars.svg), sparse round dots with varied size and opacity, and generous gaps. Crop rather than stretch. Keep them static, non-interactive and hidden from assistive technology. Omit them before they compete with status, data or text. Clip only decoration, never focus. Start with solid fills; restore them when gradients fail, contrast is insufficient or accessibility preferences call for simplification.
+Optional stars sit above the mesh but below the mark or content. Use a fixed seed or [fixed coordinates](../assets/stars.svg), sparse round dots with varied size and opacity, and generous gaps. Crop rather than stretch. The [optional six-pointed diffraction star](identity.md#optional-six-pointed-diffraction-star) is an alternative artwork motif where a product explicitly adopts it; the round-dot asset remains the neutral default. Keep them static, non-interactive and hidden from assistive technology. Omit them before they compete with status, data or text. Clip only decoration, never focus. Start with solid fills; restore them when gradients fail, contrast is insufficient or accessibility preferences call for simplification.
 
 ## Typography
 
